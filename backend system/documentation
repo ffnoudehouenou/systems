@@ -1,0 +1,241 @@
+⚙️ BACKEND DESIGN SYSTEM
+
+👉 Comment ça fonctionne ?
+
+🔹 1️⃣ ARCHITECTURE (structure et règles)
+🧱 Architecture patterns
+
+Clean Architecture
+
+Hexagonal (Ports & Adapters)
+
+Onion Architecture
+
+Modular Monolith
+
+Microservices
+
+Event-Driven Architecture
+
+📌 Règle :
+
+Le domaine ne dépend de rien.
+
+📂 Structure des dossiers (exemple standard)
+src/
+ ├── domain/
+ │   ├── entities/
+ │   ├── value-objects/
+ │   ├── services/
+ │   ├── rules/
+ │   └── events/
+ │
+ ├── application/
+ │   ├── use-cases/
+ │   ├── dto/
+ │   └── ports/
+ │
+ ├── infrastructure/
+ │   ├── controllers/
+ │   ├── repositories/
+ │   ├── database/
+ │   ├── messaging/
+ │   └── external/
+ │
+ └── shared/
+     ├── errors/
+     ├── config/
+     ├── logging/
+     └── utils/
+
+🔄 Séparation des couches
+
+Domain → logique métier pure
+
+Application → orchestration des cas d’usage
+
+Infrastructure → frameworks, DB, API
+
+Shared → transversal
+
+📌 Interdictions :
+
+Pas de DB dans le domain
+
+Pas de logique métier dans les controllers
+
+🔗 Règles de dépendances
+Infrastructure → Application → Domain
+
+
+📌 Règles :
+
+Dépendances vers l’intérieur uniquement
+
+Communication via interfaces (ports)
+
+🔹 2️⃣ BUSINESS LOGIC (le cœur métier)
+🎯 Use Cases
+
+Un use case = une intention métier
+
+Nommage explicite (CreateCitizen)
+
+Transaction boundary claire
+
+Testable indépendamment
+
+🧩 Services métiers
+
+Logique partagée entre use cases
+
+Stateless
+
+Sans dépendance technique
+
+📏 Domain Rules
+
+Règles invariantes
+
+Toujours validées
+
+Jamais contournables
+
+Exemples :
+
+Un citoyen doit être majeur
+
+Un identifiant national est unique
+
+✅ Validation Rules
+
+Validation de format
+
+Validation métier
+
+Validation d’état
+
+Validation de permission
+
+📌 Validation ≠ UI
+
+🔄 Workflow & State Machines
+
+États explicites
+
+Transitions contrôlées
+
+Règles par transition
+
+Historique des états
+
+Exemples :
+
+DRAFT → SUBMITTED → VERIFIED → ARCHIVED
+
+🔹 3️⃣ TECHNIQUES (transversal et non-fonctionnel)
+❌ Error Handling Global
+
+Gestion centralisée
+
+Codes d’erreurs standardisés
+
+Mapping erreurs → HTTP
+
+Pas d’exception brute exposée
+
+📜 Logging Standards
+
+Logs structurés (JSON)
+
+Levels normalisés (DEBUG, INFO, WARN, ERROR)
+
+Correlation ID / Trace ID
+
+Masquage des données sensibles
+
+⚡ Performance Rules
+
+Timeouts définis
+
+Cache strategy
+
+Lazy loading
+
+Bulk operations
+
+Limits sur payloads
+
+🔀 Concurrency Rules
+
+Optimistic locking
+
+Pessimistic locking (rare)
+
+Idempotency
+
+Retry policies
+
+Eventual consistency
+
+🔐 Transaction Management
+
+Transactions courtes
+
+Une transaction = un use case
+
+Rollback automatique
+
+Compensation (Saga pattern)
+
+🚩 Feature Flags
+
+Activation dynamique
+
+Par environnement
+
+Par utilisateur / rôle
+
+Kill switch
+
+Audit des changements
+
+🔹 4️⃣ CROSS-CUTTING CONCERNS (souvent oubliés)
+
+Configuration management
+
+Secrets management
+
+Internationalisation (i18n)
+
+Clock abstraction (temps testable)
+
+Multi-tenancy
+
+Background jobs
+
+Event publishing
+
+API rate limiting
+
+🔹 5️⃣ QUALITY & MAINTAINABILITY
+
+Code style
+
+Linting
+
+Static analysis
+
+Technical debt tracking
+
+Refactoring rules
+
+Documentation minimale obligatoire
+
+🧠 Résumé en 1 phrase
+
+Le Backend Design System définit les règles invisibles qui garantissent stabilité, sécurité et évolutivité.
+
+🎯 Phrase d’architecte backend
+
+“Le backend n’est pas un framework, c’est un système de règles.”

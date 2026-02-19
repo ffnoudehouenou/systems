@@ -1,0 +1,185 @@
+7️⃣ DEVOPS / PLATFORM DESIGN SYSTEM
+
+👉 Comment c’est livré et opéré ?
+
+🔹 1️⃣ ENVIRONNEMENTS STANDARDS
+
+Environnements typiques : Dev / QA / Staging / Prod
+
+Configuration identique entre environnements
+
+Isolation réseau / données sensibles
+
+Contrôle d’accès spécifique par environnement
+
+Gestion des secrets (secrets manager / vault)
+
+Étiquetage clair (tags, naming conventions)
+
+🔹 2️⃣ CI/CD PIPELINES
+
+Intégration continue (build, lint, tests unitaires)
+
+Delivery continu (déploiement en staging / prod)
+
+Déploiement continu (si applicable)
+
+Gates / approvals pour production
+
+Rollback automatique en cas d’échec
+
+Artifacts versionnés (Docker images, packages)
+
+Séparation des pipelines par microservice / projet
+
+🔹 3️⃣ BRANCHING STRATEGY
+
+Git Flow / GitHub Flow / Trunk-Based
+
+Naming conventions (feature/, hotfix/, release/)
+
+Code review obligatoire
+
+Merge via pull request avec tests automatisés
+
+Protection des branches principales
+
+🔹 4️⃣ INFRASTRUCTURE AS CODE (IaC)
+
+Terraform / CloudFormation / Pulumi / Ansible
+
+Versionnée et reviewée
+
+Paramètres spécifiques par environnement
+
+Testing des changements IaC
+
+Idempotence des scripts
+
+Documentation intégrée
+
+🔹 5️⃣ CONFIGURATION MANAGEMENT
+
+Gestion centralisée (Ansible / Chef / Puppet)
+
+Paramètres stockés séparément du code
+
+Versioning de la configuration
+
+Rollback possible
+
+Validation des configurations
+
+🔹 6️⃣ MONITORING
+
+Application monitoring (APM)
+
+Infrastructure monitoring (CPU, RAM, Disk, Network)
+
+Metrics clés (latency, errors, throughput)
+
+Health checks et readiness probes
+
+Dashboards centralisés (Grafana, Kibana)
+
+Service level indicators (SLIs)
+
+🔹 7️⃣ ALERTING
+
+Thresholds définis pour chaque métrique
+
+Multi-channel : email, Slack, PagerDuty
+
+Escalation policies
+
+Alert correlation pour éviter le bruit
+
+Test régulier des alertes
+
+🔹 8️⃣ LOGGING CENTRALISÉ
+
+Logs structurés (JSON)
+
+Centralisation via ELK / EFK / Loki
+
+Trace ID / correlation ID
+
+Rotation & retention policy
+
+Masquage des données sensibles
+
+Analyse automatisée pour incidents
+
+🔹 9️⃣ ROLLBACK STRATEGY
+
+Rollback automatique sur déploiement échoué
+
+Rollback manuel possible avec guide
+
+Versioning des artefacts
+
+Database migration rollback plan
+
+Test de rollback en staging
+
+🔹 🔟 BACKUP & RESTORE
+
+Backup automatisé et versionné
+
+Testing régulier des restores
+
+Backup off-site / cloud
+
+Backup crypté
+
+RPO / RTO définis par SLA
+
+🔹 1️⃣1️⃣ SCALABILITY RULES
+
+Auto-scaling (horizontal / vertical)
+
+Load balancing
+
+Caching strategy
+
+Queue / worker patterns
+
+Database sharding / partitioning
+
+Rate limiting pour protéger services
+
+🔹 1️⃣2️⃣ SLO / SLA / SRE RULES
+
+Définition SLO (service level objectives)
+
+SLA contractualisés avec utilisateurs / clients
+
+Error budgets
+
+Post-mortem sur incidents
+
+Continuous improvement
+
+Observability intégrée dans tout le pipeline
+
+🔹 1️⃣3️⃣ CROSS-CUTTING CONCERNS
+
+Security in CI/CD (SAST, DAST)
+
+Compliance checks (audit pipelines)
+
+Secret scanning
+
+Deployment gating
+
+Environment tagging / metadata
+
+Documentation automatisée des pipelines
+
+🧠 Résumé en 1 phrase
+
+Le DevOps / Platform Design System définit comment le code passe de l’écriture à la production, de manière fiable, sécurisée et observée.
+
+🎯 Phrase de senior DevOps Architect
+
+“Un pipeline ne livre pas un code, il livre la confiance.”

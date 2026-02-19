@@ -1,0 +1,179 @@
+🗄️ DATA DESIGN SYSTEM
+
+👉 Comment la donnée est structurée ?
+
+🔹 1️⃣ MODÈLE DE DONNÉES CANONIQUE
+
+Définition d’un modèle unique et central pour tous les services
+
+Harmonisation des noms et types de champs
+
+Mapping entre systèmes internes et externes
+
+Support multi-tenant si nécessaire
+
+Définition des entités principales et leurs relations
+
+📌 Exemples : Citizen, Address, Transaction
+
+🔹 2️⃣ NAMING CONVENTIONS
+
+Tables / collections : noms pluriels en anglais (citizens)
+
+Colonnes / champs : snake_case ou camelCase, cohérent sur tout le projet
+
+Indices : préfixe type (idx_) + table + champs
+
+Contraintes : préfixe type (fk_, pk_, uq_)
+
+Éviter les abréviations ambiguës
+
+Documentation obligatoire
+
+🔹 3️⃣ TYPES DE DONNÉES
+
+Primitives : string, int, float, boolean, datetime, uuid
+
+Complexes / JSON
+
+Enum / set
+
+Decimal / currency
+
+Geo / spatial types
+
+Consistency across databases
+
+🔹 4️⃣ RELATIONS
+
+1-1 (e.g., Citizen → Passport)
+
+1-N (e.g., Citizen → Addresses)
+
+N-N (via table de jointure)
+
+Définition claire des cardinalités
+
+Contraintes d’intégrité
+
+Cascade rules (delete / update)
+
+🔹 5️⃣ CLÉS PRIMAIRES / ÉTRANGÈRES
+
+PK : unique, stable, idéalement UUID
+
+FK : explicitement définie
+
+Index sur clés étrangères
+
+Convention de nommage : fk_<table>_<referenced_table>
+
+🔹 6️⃣ SOFT DELETE
+
+Champs deleted_at ou is_deleted
+
+Historisation pour audit
+
+Respect des règles RGPD
+
+Filtrage automatique dans ORM / queries
+
+🔹 7️⃣ AUDIT FIELDS
+
+created_at, created_by
+
+updated_at, updated_by
+
+deleted_at, deleted_by
+
+version pour gestion de concurrence
+
+Journalisation des modifications critiques
+
+🔹 8️⃣ MIGRATION RULES
+
+Scripted migrations via ORM / outils
+
+Rollback possible
+
+Backward compatibility
+
+Naming : YYYYMMDD_description
+
+Test en environnement staging
+
+Validation des dépendances
+
+🔹 9️⃣ INDEXING RULES
+
+Index primaire / secondaire
+
+Index composite
+
+Index unique
+
+Full-text / spatial si nécessaire
+
+Stratégie de maintenance
+
+Performance monitoring
+
+🔹 🔟 DATA VERSIONING
+
+Version des entités
+
+Version des contrats (API / DB)
+
+Historisation des changements
+
+Migration planifiée
+
+Support multi-version en prod si nécessaire
+
+🔹 1️⃣1️⃣ DATA CONTRACTS
+
+Définition claire entre producteurs et consommateurs
+
+Types et formats stricts
+
+Validation côté producteur
+
+Contrat versionné
+
+Automatisation tests de conformité
+
+🔹 1️⃣2️⃣ DATA VALIDATION RULES
+
+Validation au niveau DB (contraintes, triggers)
+
+Validation côté service
+
+Types, formats, unicité, ranges
+
+Business rules (âge ≥ 18, montant positif, etc.)
+
+Gestion des erreurs standardisées
+
+🔹 1️⃣3️⃣ CROSS-CUTTING CONCERNS
+
+Normalization / Denormalization rules
+
+Referential integrity
+
+Data encryption at rest
+
+Masking sensitive fields
+
+GDPR / compliance
+
+Backup & restore rules
+
+Data retention policy
+
+🧠 Résumé en 1 phrase
+
+Le Data Design System définit comment chaque donnée est nommée, stockée, reliée, validée et auditable dans l’entreprise.
+
+🎯 Phrase de senior Data Architect
+
+“Une donnée sans règles est une dette technique à vie.”

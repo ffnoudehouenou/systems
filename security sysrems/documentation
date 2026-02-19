@@ -1,0 +1,203 @@
+🔐 SECURITY DESIGN SYSTEM
+
+👉 Comment c’est protégé ?
+
+🔹 1️⃣ AUTHENTIFICATION
+
+JWT (JSON Web Tokens)
+
+OAuth2 / OpenID Connect
+
+SSO (Single Sign-On)
+
+Multi-Factor Authentication (MFA / 2FA)
+
+Session management
+
+Password policies (complexity, expiration, history)
+
+Token expiration & rotation
+
+Brute-force protection
+
+Device / IP recognition
+
+🔹 2️⃣ AUTORISATION
+
+RBAC (Role-Based Access Control)
+
+ABAC (Attribute-Based Access Control)
+
+Permission granularity
+
+Policy enforcement points
+
+Segregation of duties
+
+Contextual access (time, location, device)
+
+Least privilege principle
+
+🔹 3️⃣ GESTION DES RÔLES ET PERMISSIONS
+
+Role hierarchy
+
+Default roles / permissions
+
+Role assignment workflows
+
+Permission revocation
+
+Audit trail des changements
+
+Admin vs user vs service roles
+
+🔹 4️⃣ CHIFFREMENT (ENCRYPTION)
+
+Data at rest (DB, files, backups)
+
+Data in transit (TLS 1.2+, HTTPS)
+
+Key management (rotation, storage, revocation)
+
+End-to-end encryption (E2EE) si nécessaire
+
+Field-level encryption pour données sensibles
+
+Hashing passwords (bcrypt, Argon2)
+
+Encrypted secrets (vault / KMS)
+
+🔹 5️⃣ SECRETS MANAGEMENT
+
+Central vault (HashiCorp Vault, AWS Secrets Manager…)
+
+Access control
+
+Rotation automatique
+
+Audit des accès
+
+Encryption au repos
+
+🔹 6️⃣ VALIDATION DES ENTRÉES
+
+Input sanitization
+
+SQL/NoSQL injection prevention
+
+XSS protection
+
+CSRF protection
+
+Length & type validation
+
+Whitelisting / allowlist
+
+Content-type validation
+
+🔹 7️⃣ RATE LIMITING & THROTTLING
+
+Par API / utilisateur / IP
+
+Burst & sustained limits
+
+Retry headers (Retry-After)
+
+Integration avec WAF ou API Gateway
+
+Protection contre DDoS légers
+
+🔹 8️⃣ PROTECTION CONTRE OWASP TOP 10
+
+Injection
+
+Broken Authentication
+
+Sensitive Data Exposure
+
+XML External Entities (XXE)
+
+Broken Access Control
+
+Security Misconfiguration
+
+Cross-Site Scripting (XSS)
+
+Insecure Deserialization
+
+Using Components with Known Vulnerabilities
+
+Insufficient Logging & Monitoring
+
+📌 Règle : test automatisé + revue régulière
+
+🔹 9️⃣ AUDIT LOGS
+
+Logs centralisés et structurés (JSON)
+
+Correlation ID / Trace ID
+
+User / Service action
+
+Read / Write / Delete / Login events
+
+Alerting sur comportements suspects
+
+Retention policy
+
+Tamper-proof / append-only
+
+🔹 🔟 INCIDENT RESPONSE RULES
+
+Defined IR plan
+
+Triage & escalation process
+
+Containment & mitigation steps
+
+Communication plan
+
+Post-mortem and lessons learned
+
+Integration avec SIEM / SOC
+
+Recovery & rollback
+
+🔹 1️⃣1️⃣ ZERO TRUST PRINCIPLES
+
+Trust nothing, verify everything
+
+Micro-segmentation
+
+Continuous authentication & authorization
+
+Least privilege by default
+
+Device & network posture assessment
+
+Logging & monitoring en continu
+
+Segregation of networks / services
+
+🔹 1️⃣2️⃣ CROSS-CUTTING CONCERNS
+
+Security by design
+
+Security in CI/CD pipelines
+
+Dependency scanning (SCA)
+
+Container & cloud hardening
+
+Secrets in environment variables (avoid plain text)
+
+Security testing automated (SAST, DAST, IAST)
+
+🧠 Résumé en 1 phrase
+
+Le Security Design System garantit que chaque couche de l’application est protégée contre les risques connus et émergents.
+
+🎯 Phrase de senior Security Architect
+
+“La sécurité n’est pas un module, c’est un comportement systémique.”

@@ -1,0 +1,159 @@
+🧪 TESTING DESIGN SYSTEM
+
+👉 Comment on vérifie que ça marche ?
+
+🔹 1️⃣ TEST PYRAMID
+
+Unit tests → base de la pyramide, rapide, isolés
+
+Integration tests → couche intermédiaire, interaction entre composants
+
+End-to-End tests → sommet, tests complets du workflow utilisateur
+
+Contract tests → validation des APIs / contrats entre services
+
+Exploratory / manual tests → sur besoins spécifiques
+
+📌 Règle : plus bas dans la pyramide = plus rapide et plus fiable
+
+🔹 2️⃣ UNIT TESTS
+
+Test de fonction / classe isolée
+
+Mock / Stub pour dépendances
+
+Assert sur sorties attendues
+
+Rapide, exécuté à chaque commit
+
+Naming convention : should_<expected_behavior>_when_<condition>
+
+🔹 3️⃣ INTEGRATION TESTS
+
+Test de flux entre modules / services
+
+Base de données réelle ou simulée
+
+File system, queues, API externes simulées
+
+Test de contrats et data flow
+
+Idempotence et état attendu
+
+🔹 4️⃣ END-TO-END (E2E) TESTS
+
+Tests utilisateur complets
+
+Simulation de navigateur / API
+
+Workflow principal + scénarios critiques
+
+Environnements staging / CI
+
+Rapports clairs pour QA / product
+
+🔹 5️⃣ CONTRACT TESTS
+
+Validation des APIs
+
+Pact / OpenAPI / Swagger tests
+
+Vérification des versions et compatibilité
+
+Test entre producteurs et consommateurs
+
+Automatisation dans CI/CD
+
+🔹 6️⃣ SECURITY TESTS
+
+SAST (Static Application Security Testing)
+
+DAST (Dynamic Application Security Testing)
+
+OWASP Top 10 coverage
+
+Secrets / credentials scan
+
+Injection & XSS tests
+
+CI integration obligatoire
+
+🔹 7️⃣ PERFORMANCE TESTS
+
+Load tests
+
+Stress tests
+
+Spike tests
+
+Soak / endurance tests
+
+Monitoring des ressources (CPU, RAM, DB)
+
+SLA / SLO verification
+
+🔹 8️⃣ TEST DATA MANAGEMENT
+
+Dataset isolé par environnement
+
+Masquage / anonymisation
+
+Reproductibilité
+
+Seed / factories pour tests
+
+Versioning / snapshot des données critiques
+
+🔹 9️⃣ COVERAGE RULES
+
+Objectif minimal (ex: 80% unité)
+
+Mesure sur tests unitaires & intégration
+
+Rapports automatisés dans CI
+
+Coverage = guide, pas prétexte à fake tests
+
+🔹 🔹 NAMING CONVENTIONS
+
+Tests nommés clairement
+
+Structure de dossiers cohérente
+
+Pattern : <unit>.<method>.<expected_behavior>.spec.js
+
+Distinction unit, integration, e2e, contract
+
+🔹 1️⃣0️⃣ CI TEST STRATEGY
+
+Tests automatiques sur push / PR
+
+Gate pour merge en main branch
+
+Reports clairs et détaillés
+
+Test parallélisation pour rapidité
+
+Test flakiness / retries définis
+
+🔹 1️⃣1️⃣ TEST DOCUMENTATION
+
+Objectif de chaque suite de test
+
+Scénarios couverts
+
+Données d’exemple
+
+Setup / teardown
+
+Liens vers user stories / exigences
+
+Historique des modifications
+
+🧠 Résumé en 1 phrase
+
+Le Testing Design System garantit que le produit fonctionne comme prévu, reste stable et détecte les régressions efficacement.
+
+🎯 Phrase de senior QA / Test Architect
+
+“Tester n’est pas vérifier le code, c’est vérifier la confiance qu’on peut avoir en lui.”

@@ -1,0 +1,155 @@
+📦 PRODUCT DESIGN SYSTEM
+
+👉 Pourquoi on le construit ?
+
+🔹 1️⃣ VISION PRODUIT
+
+Objectif global du produit
+
+Problème utilisateur ciblé
+
+Positionnement marché
+
+Long-term goals / mission
+
+Alignment avec stratégie de l’entreprise
+
+🔹 2️⃣ VALUE PROPOSITION
+
+Bénéfices clés pour l’utilisateur
+
+Différenciateurs par rapport à la concurrence
+
+Arguments clairs et mesurables
+
+Adapté aux segments de personas
+
+Utilisation dans communication et marketing
+
+🔹 3️⃣ PERSONAS
+
+Profils utilisateurs représentatifs
+
+Besoins, motivations, frustrations
+
+Comportements typiques
+
+Priorisation par valeur pour le produit
+
+Mise à jour régulière selon feedback réel
+
+🔹 4️⃣ USER STORIES
+
+Format standard : “En tant que <persona>, je veux <fonctionnalité> afin de <bénéfice>”
+
+Acceptance criteria clairs et testables
+
+Liens vers use cases et backlog
+
+Priorisation selon valeur et effort
+
+Versionnée et documentée
+
+🔹 5️⃣ USE CASES
+
+Scénarios détaillés d’utilisation
+
+Flows principaux et alternatifs
+
+Interaction entre modules / services
+
+Conditions préalables et post-conditions
+
+Mapping avec user stories et KPIs
+
+🔹 6️⃣ BUSINESS RULES
+
+Règles métier explicites
+
+Contraintes et validations
+
+Priorité sur cohérence du domaine
+
+Documentation centralisée
+
+Respect des réglementations et compliance
+
+🔹 7️⃣ KPIs
+
+Mesure de performance produit
+
+Exemples : adoption, rétention, conversion
+
+Collecte automatisée si possible
+
+Fréquence et méthode de suivi
+
+Liens avec objectifs stratégiques
+
+🔹 8️⃣ OKRs
+
+Objectifs qualitatifs / quantitatifs
+
+Résultats clés mesurables
+
+Alignement avec roadmap
+
+Suivi trimestriel ou annuel
+
+Communication transparente à l’équipe
+
+🔹 9️⃣ ROADMAP
+
+Vision à moyen / long terme
+
+Features planifiées et releases
+
+Priorisation par valeur / effort
+
+Indication des dépendances
+
+Communication claire aux stakeholders
+
+🔹 🔟 BACKLOG STRUCTURE
+
+Structure hiérarchique : Epic → User Story → Task
+
+Priorisation claire (MoSCoW, WSJF…)
+
+Gestion du cycle de vie : TODO / In Progress / Done
+
+Mise à jour régulière
+
+Liens avec KPIs et OKRs
+
+🔹 1️⃣1️⃣ PRIORITIZATION RULES
+
+Critères : valeur, effort, risque, dépendances
+
+Méthodes standardisées (WSJF, RICE, Kano)
+
+Transparence dans décisions
+
+Validation avec Product Owner / stakeholders
+
+Ajustements réguliers selon feedback réel
+
+🔹 1️⃣2️⃣ CROSS-CUTTING CONCERNS
+
+Alignement produit / business / tech
+
+Documentation centralisée et accessible
+
+Feedback loops avec utilisateurs
+
+Mesure continue de la valeur
+
+Révision périodique de roadmap et backlog
+
+🧠 Résumé en 1 phrase
+
+Le Product Design System définit le “pourquoi” et le “quoi” du produit pour guider toutes les décisions et priorités.
+
+🎯 Phrase de senior Product Manager
+
+“Un produit sans système de design produit, c’est naviguer sans carte.”

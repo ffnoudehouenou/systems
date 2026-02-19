@@ -1,0 +1,271 @@
+🧠 UX DESIGN SYSTEM
+
+👉 Comment ça se vit ? (l’expérience utilisateur)
+
+🔹 1️⃣ USER UNDERSTANDING (comprendre l’utilisateur)
+👤 User Personas
+
+Persona primaire / secondaire
+
+Objectifs
+
+Motivations
+
+Frustrations / pain points
+
+Compétences digitales
+
+Contexte d’usage (device, lieu, réseau)
+
+Contraintes (temps, handicap, langue)
+
+Scénarios clés
+
+🔹 2️⃣ USER JOURNEYS (parcours globaux)
+
+Parcours happy path
+
+Parcours alternatifs
+
+Parcours d’erreur
+
+Parcours de récupération
+
+Points de friction
+
+Moments clés (aha moments)
+
+Émotions par étape
+
+Canaux (web, mobile, agent, API)
+
+Dépendances backend
+
+KPI par étape
+
+🔹 3️⃣ USER FLOWS (flux d’actions)
+
+Flux principal
+
+Flux secondaires
+
+Conditions & branches
+
+États système
+
+Décisions utilisateur
+
+Prérequis
+
+Sorties possibles
+
+Abandons possibles
+
+Reprise de flux
+
+📌 Règle :
+
+Un flow = une intention utilisateur
+
+🔹 4️⃣ WIREFRAMES (structure sans design)
+
+Wireframes low-fidelity
+
+Wireframes mid-fidelity
+
+États d’écrans
+
+Contenus obligatoires
+
+Hiérarchie visuelle
+
+Zones interactives
+
+Responsive wireframes
+
+Annotations fonctionnelles
+
+🔹 5️⃣ INTERACTION RULES (comportements)
+
+Click / tap behavior
+
+Hover behavior
+
+Focus behavior
+
+Keyboard interactions
+
+Scroll behavior
+
+Drag & drop
+
+Swipe gestures
+
+Long press rules
+
+Disabled behavior
+
+🔹 6️⃣ MICRO-INTERACTIONS (détails qui comptent)
+
+Feedback instantané
+
+Animations de validation
+
+Animations d’erreur
+
+Transitions d’état
+
+Chargement progressif
+
+Confirmation d’action
+
+Undo patterns
+
+📌 Toujours :
+
+Subtiles
+
+Rapides
+
+Utiles
+
+🔹 7️⃣ FEEDBACK RULES (communication système)
+✅ Success
+
+Message clair
+
+Action suivante suggérée
+
+❌ Error
+
+Message humain
+
+Cause compréhensible
+
+Solution proposée
+
+Pas de jargon technique
+
+⏳ Loading
+
+Skeleton plutôt que spinner
+
+Timeout messages
+
+Indication de progression
+
+🔹 8️⃣ ACCESSIBILITY RULES (obligatoire)
+
+WCAG 2.1 AA / AAA
+
+Navigation clavier
+
+Ordre de focus
+
+Labels visibles
+
+ARIA roles
+
+Alternatives textuelles
+
+Couleurs non exclusives
+
+Temps suffisant pour agir
+
+🔹 9️⃣ MOBILE-FIRST & RESPONSIVE RULES
+
+Contenu prioritaire
+
+Zones tactiles ≥ 44px
+
+Gestes mobiles
+
+Pas de hover-only
+
+Orientation supportée
+
+Offline / faible réseau
+
+Performance perçue
+
+🔹 🔟 ERROR PREVENTION PATTERNS
+
+Validation en temps réel
+
+Masques de saisie
+
+Valeurs par défaut intelligentes
+
+Désactivation des actions impossibles
+
+Confirmation avant actions critiques
+
+Prévisualisation
+
+Undo au lieu de confirm
+
+🔹 1️⃣1️⃣ EMPTY STATES
+
+Message explicatif
+
+Illustration utile
+
+Action proposée
+
+Ton rassurant
+
+Pas de vide silencieux
+
+🔹 1️⃣2️⃣ ONBOARDING PATTERNS
+
+First-time experience
+
+Progressive disclosure
+
+Tooltips guidés
+
+Tutoriels courts
+
+Checklists
+
+Skip possible
+
+Rappels contextuels
+
+🔹 1️⃣3️⃣ CONSISTENCY & USABILITY RULES
+
+Pas de surprise
+
+Même action = même résultat
+
+Convention > créativité
+
+Moins de charge cognitive
+
+Reconnaissance > mémorisation
+
+🔹 1️⃣4️⃣ MEASUREMENT & IMPROVEMENT
+
+UX KPIs
+
+Taux d’erreur
+
+Temps de tâche
+
+Taux d’abandon
+
+Heatmaps
+
+Feedback utilisateurs
+
+Tests utilisateurs
+
+A/B testing
+
+🧠 Résumé en 1 phrase
+
+Le UX Design System définit comment un utilisateur pense, agit, comprend et ressent à chaque étape.
+
+🎯 Phrase de senior UX
+
+“Une bonne UX ne s’explique pas, elle disparaît.”

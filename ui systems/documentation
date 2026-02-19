@@ -1,0 +1,394 @@
+🎨 UI DESIGN SYSTEM
+
+👉 Comment ça se voit ? (les éléments visuels)
+
+🔹 1️⃣ FOUNDATIONS (les règles immuables)
+🎨 Palette de couleurs
+
+Primary
+
+Secondary
+
+Accent
+
+Neutral (grays)
+
+Background
+
+Text colors
+
+States
+
+Success
+
+Warning
+
+Error
+
+Info
+
+Disabled
+
+Overlay / scrim
+
+📌 Règles :
+
+Contraste WCAG AA/AAA
+
+Dark mode / Light mode
+
+Tokens nommés (pas de couleurs “en dur”)
+
+✍️ Typographie
+
+Font family principale
+
+Font family secondaire
+
+Fallback fonts
+
+Tailles (H1 → H6, Body, Caption)
+
+Graisses (Light → Bold)
+
+Line-height
+
+Letter-spacing
+
+Paragraph spacing
+
+Text alignment
+
+Text truncation (ellipsis)
+
+📐 Grille & Spacing
+
+Grille (8pt / 4pt)
+
+Colonnes (12 / 16)
+
+Marges
+
+Gutters
+
+Padding standards
+
+Spacing tokens (space-xs, space-md…)
+
+📱 Breakpoints Responsive
+
+Mobile
+
+Tablet
+
+Laptop
+
+Desktop
+
+Large screens
+
+Orientation rules
+
+Container max-width
+
+🌫️ Shadows / Elevation
+
+Levels (0 → 5)
+
+Hover elevation
+
+Active elevation
+
+Disabled elevation
+
+Focus elevation
+
+◼️ Border & Shape
+
+Border radius (xs → xl)
+
+Border width
+
+Border color
+
+Outline styles
+
+Divider styles
+
+🧩 Icons System
+
+Icon library
+
+Sizes
+
+Stroke / fill rules
+
+Color inheritance
+
+RTL compatibility
+
+Accessibility labels
+
+🔑 Design Tokens
+
+Colors tokens
+
+Typography tokens
+
+Spacing tokens
+
+Shadow tokens
+
+Motion tokens
+
+Export formats
+
+CSS variables
+
+JSON
+
+Tailwind
+
+Figma Tokens
+
+🔹 2️⃣ UI COMPONENTS (briques réutilisables)
+🔘 Actions
+
+Button
+
+Icon button
+
+Button group
+
+Floating action button (FAB)
+
+Split button
+
+États :
+
+Default
+
+Hover
+
+Focus
+
+Active
+
+Disabled
+
+Loading
+
+🧾 Formulaires
+
+Input (text, email, number, password)
+
+Textarea
+
+Select
+
+Autocomplete
+
+Checkbox
+
+Radio
+
+Switch / Toggle
+
+Date picker
+
+Time picker
+
+File upload
+
+Slider
+
+Validation messages
+
+Helper text
+
+🧱 Feedback & Status
+
+Alert
+
+Toast / Snackbar
+
+Badge
+
+Tag / Chip
+
+Progress bar
+
+Spinner
+
+Skeleton
+
+Empty state
+
+Error state
+
+🧭 Navigation
+
+Navbar
+
+Sidebar
+
+Menu
+
+Dropdown menu
+
+Tabs
+
+Breadcrumbs
+
+Pagination
+
+Stepper
+
+Tree view
+
+🗂️ Data Display
+
+Card
+
+List
+
+Table
+
+Data grid
+
+Accordion
+
+Timeline
+
+Avatar
+
+Tooltip
+
+Popover
+
+🪟 Overlays
+
+Modal
+
+Dialog
+
+Drawer
+
+Bottom sheet
+
+Tooltip
+
+Popover
+
+🔹 3️⃣ LAYOUTS (structure des pages)
+🧩 Structure
+
+App shell
+
+Header
+
+Footer
+
+Sidebar
+
+Main content
+
+Grid layout
+
+Split layout
+
+📄 Templates de pages
+
+Dashboard
+
+List page
+
+Detail page
+
+Form page
+
+Search page
+
+Settings page
+
+Authentication pages
+
+Error pages (404, 500)
+
+Empty states pages
+
+📐 Layout rules
+
+Scroll behavior
+
+Sticky elements
+
+Z-index scale
+
+Responsive rearrangement
+
+Safe areas (mobile)
+
+🔹 4️⃣ MOTION & INTERACTION (souvent oubliés)
+
+Animation durations
+
+Easing functions
+
+Transition rules
+
+Hover effects
+
+Focus animations
+
+Page transitions
+
+Loading transitions
+
+Reduced motion mode
+
+🔹 5️⃣ ACCESSIBILITY (obligatoire)
+
+Color contrast rules
+
+Keyboard navigation
+
+Focus order
+
+ARIA roles
+
+Screen reader labels
+
+Touch target size
+
+Error announcement
+
+Language attributes
+
+🔹 6️⃣ DOCUMENTATION & USAGE
+
+Do / Don’t
+
+Usage guidelines
+
+Variants & props
+
+Code snippets
+
+Figma source
+
+Storybook
+
+Versioning
+
+Changelog
+
+Contribution rules
+
+🧠 Résumé en 1 phrase
+
+Le UI Design System définit chaque pixel, chaque interaction et chaque règle d’assemblage d’une interface.
+
+🎯 Phrase d’architecte UI
+
+“Un écran n’est jamais conçu, il est assemblé à partir du Design System.”

@@ -1,0 +1,95 @@
+🛡️ ISO 27005 DESIGN SYSTEM
+
+👉 Comment gérer systématiquement les risques liés à la sécurité de l’information ?
+
+🔹 0️⃣ INVENTAIRE DES ACTIFS (Asset Inventory)
+
+Identifier tous les actifs informationnels : systèmes, données, applications, documents, personnel
+
+Classer chaque actif selon sensibilité, criticité, propriétaire
+
+Maintenir un référentiel centralisé et à jour
+
+Cartographier les dépendances et relations pour évaluer les impacts
+
+🔹 1️⃣ CONTEXTE DE L’ORGANISATION
+
+Définir objectifs business et périmètre du système de gestion des risques
+
+Identifier parties prenantes, contraintes légales, réglementaires et contractuelles
+
+Définir critères d’acceptation des risques
+
+🔹 2️⃣ IDENTIFICATION DES RISQUES
+
+Identifier menaces et vulnérabilités pour chaque actif
+
+Catégoriser les risques : sécurité, opérationnel, technique, conformité
+
+Considérer facteurs internes et externes
+
+Documenter les scénarios de risque
+
+🔹 3️⃣ ÉVALUATION DES RISQUES
+
+Analyse de la probabilité et de l’impact (qualitative et quantitative)
+
+Calcul du niveau de risque selon méthode standardisée (ex : risk = probability × impact)
+
+Priorisation des risques critiques
+
+Visualisation via heatmaps ou scoring
+
+🔹 4️⃣ TRAITEMENT DES RISQUES
+
+Définir mesures de contrôle adaptées : prévention, détection, mitigation
+
+Stratégies possibles : réduire, transférer, accepter ou éviter le risque
+
+Suivi de l’efficacité des mesures
+
+Workflow documenté pour validation et approbation
+
+🔹 5️⃣ ACCEPTATION DES RISQUES
+
+Processus formalisé pour accepter ou refuser les risques résiduels
+
+Documentation de la décision et justification
+
+Alignement avec la tolérance au risque de l’organisation
+
+🔹 6️⃣ COMMUNICATION & CONSULTATION
+
+Impliquer parties prenantes internes et externes
+
+Reporting périodique sur risques et mesures
+
+Sensibilisation des équipes sur les risques critiques
+
+🔹 7️⃣ MONITORING & REVUE
+
+Suivi continu des risques et contrôles
+
+Détection de nouveaux risques ou aggravation
+
+Audit périodique et mise à jour de la cartographie des risques
+
+Documentation centralisée et traçable
+
+🔹 8️⃣ CROSS-CUTTING CONCERNS
+
+Intégration avec Asset Inventory, GRC, Security, IAM, PKI, DevOps
+
+Support pour audits internes et externes
+
+KPIs et dashboards pour comité de direction
+
+Amélioration continue basée sur incidents et feedback
+
+🧠 Résumé
+
+Le ISO 27005 Design System formalise la gestion des risques de sécurité de l’information en s’appuyant sur un processus structuré, répétable et traçable.
+
+🎯 Phrase de senior ISO 27005 Risk Manager
+
+“La sécurité de l’information n’est pas une réaction, c’est un processus basé sur la connaissance et la maîtrise des risques.”

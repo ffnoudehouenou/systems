@@ -1,0 +1,193 @@
+📚 DOCUMENTATION DESIGN SYSTEM
+
+👉 Comment on explique et partage ?
+
+🔹 1️⃣ README TEMPLATE
+
+Objectif du projet
+
+Installation / Setup rapide
+
+Usage de base
+
+Commandes principales
+
+Structure du projet
+
+Liens vers documentation détaillée
+
+Conventions et standards
+
+Mainteneurs / contacts
+
+🔹 2️⃣ ARCHITECTURE DOC TEMPLATE
+
+Diagrammes globaux (high-level)
+
+Composants / modules principaux
+
+Relations et flux
+
+Décisions architecturales clés
+
+Contraintes techniques et fonctionnelles
+
+Dépendances externes
+
+Sécurité et performance
+
+Évolutivité et roadmap
+
+🔹 3️⃣ API DOC TEMPLATE
+
+Endpoints
+
+Paramètres
+
+Responses (succès / erreurs)
+
+Codes HTTP
+
+Examples request/response
+
+Versioning
+
+Authentification & autorisation
+
+Rate limits
+
+Changelog & deprecation notes
+
+🔹 4️⃣ ADR (ARCHITECTURE DECISION RECORDS)
+
+Décision prise
+
+Contexte
+
+Options évaluées
+
+Décision finale
+
+Conséquences
+
+Date et auteur
+
+Lien avec diagrammes et code
+
+🔹 5️⃣ DIAGRAM STANDARDS
+
+Types : UML, C4, flowcharts, sequence diagrams
+
+Styles uniformisés (couleurs, formes, taille)
+
+Naming convention des composants
+
+Version control pour diagrammes
+
+Liens avec code / modules
+
+Outils standardisés (Mermaid, PlantUML, draw.io)
+
+🔹 6️⃣ CODE COMMENTS RULES
+
+Explication du “pourquoi”, pas du “quoi”
+
+Standard de docstring (Python, JS, Java…)
+
+TODO / FIXME conventions
+
+Liens vers tickets / user stories
+
+Exemples si pertinent
+
+Pas de commentaires obsolètes
+
+🔹 7️⃣ DOCS-AS-CODE STRUCTURE
+
+Documentation versionnée avec code
+
+Répertoire dédié (/docs)
+
+Markdown / AsciiDoc / reStructuredText
+
+Génération statique possible (Docusaurus, MkDocs)
+
+Lien vers README principal
+
+CI pour validation / build docs
+
+🔹 8️⃣ VERSIONING DOC
+
+Numérotation synchronisée avec version du produit
+
+Historique des modifications
+
+Tag / branch spécifique si nécessaire
+
+Changelog lié à version
+
+Archivage des anciennes versions
+
+🔹 9️⃣ CHANGELOG
+
+Format standard (Keep a Changelog)
+
+Séparation : Added, Changed, Deprecated, Removed, Fixed, Security
+
+Liens vers tickets ou commits
+
+Publication synchronisée avec release
+
+Historique complet et lisible
+
+🔹 🔟 GLOSSARY
+
+Définitions des termes métier
+
+Acronymes
+
+Concepts techniques clés
+
+Liens vers documentation pertinente
+
+Mise à jour continue par l’équipe
+
+Uniformité entre projets
+
+🔹 1️⃣1️⃣ ONBOARDING DOCUMENTATION
+
+Guide du nouvel arrivant
+
+Setup local complet
+
+Conventions et standards
+
+Principaux modules et responsabilités
+
+Liens vers documentation, diagrammes et API
+
+Bonnes pratiques et pièges fréquents
+
+Contacts pour questions
+
+🔹 1️⃣2️⃣ CROSS-CUTTING CONCERNS
+
+Accessibilité de la doc
+
+Relecture et validation régulières
+
+Documentation bilingue si nécessaire
+
+Templates et guides standards pour toutes les équipes
+
+Automatisation (CI pour génération, tests de liens)
+
+Liens inter-documents et recherche facile
+
+🧠 Résumé en 1 phrase
+
+Le Documentation Design System garantit que le savoir est partagé de manière claire, structurée et accessible à toute l’équipe.
+
+🎯 Phrase de senior Technical Writer
+
+“Une documentation n’est pas un luxe, c’est le langage commun de l’équipe.”
